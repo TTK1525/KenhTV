@@ -133,11 +133,37 @@ https://livesport.io.vn/ott/viptv.php?id=daznlaliga
 #KODIPROP:inputstream.adaptive.license_key=072eeb02f6744f838fcc8f0ef36b312e:b797c12f2dd64728aae23fd3c8ef275c
 https://udn-streamer1.cdn.3bbtv.com:8443/3bb/live/109/109.mpd
 
-#EXTINF:-1 tvg-id="MONO29.th@SD" group-title="TH",MONO 29
-https://lb1-live-mv.v2h-cdn.com/hls/ffbc/ffolvgdhk/ffolvgdhk.m3u8
+##EXTINF:-1 tvg-id="MONO29.th@SD" group-title="TH",MONO 29
+#https://lb1-live-mv.v2h-cdn.com/hls/ffbc/ffolvgdhk/ffolvgdhk.m3u8
 
 #EXTINF:-1 tvg-id="MONO29.th@SD" group-title="TH",MONO 29
 #EXTVLCOPT:http-user-agent=AISPlay/2.9.17.29 (Linux;Android 11) ExoPlayerLib/2.9.6
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=072eeb02f6744f838fcc8f0ef36b312e:b797c12f2dd64728aae23fd3c8ef275c
 https://udn-streamer1.cdn.3bbtv.com:8443/3bb/live/29/29.mpd
+
+#EXTINF:-1 tvg-id="nowtv:4049" tvg-logo="/api/nowtv/logo/4049" group-title="Custom",Sky Sports News
+https://film4k.pl/api/m3u/1ee23160930be4077b4b821369b762f7/stream/nowtv%3A4049?exp=1796024930606&sig=NwY2-YNJdvo3qu9_IODO6N
+#EXTINF:-1 tvg-id="nowtv:4002" tvg-logo="/api/nowtv/logo/4002" group-title="Custom",Sky Sports Main Event
+https://film4k.pl/api/m3u/1ee23160930be4077b4b821369b762f7/stream/nowtv%3A4002?exp=1796024930606&sig=pqgzTZFJb8SsNJdd4e6DqU
+#EXTINF:-1 tvg-id="nowtv:4010" tvg-logo="/api/nowtv/logo/4010" group-title="Custom",Sky Sports Premier League
+https://film4k.pl/api/m3u/1ee23160930be4077b4b821369b762f7/stream/nowtv%3A4010?exp=1796024930606&sig=JNJUEFJQT5UyC5MWB--43m
+#EXTINF:-1 tvg-id="nowtv:3939" tvg-logo="/api/nowtv/logo/3939" group-title="Custom",Sky Sports Football
+https://film4k.pl/api/m3u/1ee23160930be4077b4b821369b762f7/stream/nowtv%3A3939?exp=1796024930606&sig=St0CotiIzLBEdri8_io6Rf
+#EXTINF:-1 tvg-id="nowtv:4081" tvg-logo="/api/nowtv/logo/4081" group-title="Custom",Sky Sports Cricket
+https://film4k.pl/api/m3u/1ee23160930be4077b4b821369b762f7/stream/nowtv%3A4081?exp=1796024930606&sig=aT8EGAiQHcg6RZYnnfiZCY
+#EXTINF:-1 tvg-id="nowtv:4026" tvg-logo="/api/nowtv/logo/4026" group-title="Custom",Sky Sports Golf
+https://film4k.pl/api/m3u/1ee23160930be4077b4b821369b762f7/stream/nowtv%3A4026?exp=1796024930606&sig=3RpRvqvptSOuElNC2uJ0i_
+#EXTINF:-1 tvg-id="nowtv:3835" tvg-logo="/api/nowtv/logo/3835" group-title="Custom",Sky Sports Formula 1
+https://film4k.pl/api/m3u/1ee23160930be4077b4b821369b762f7/stream/nowtv%3A3835?exp=1796024930606&sig=Nh4pF-CGjAOfshTdhLqmLg
+#EXTINF:-1 tvg-id="nowtv:1284" tvg-logo="/api/nowtv/logo/1284" group-title="Custom",Sky Sports Tennis
+https://film4k.pl/api/m3u/1ee23160930be4077b4b821369b762f7/stream/nowtv%3A1284?exp=1796024930606&sig=1SlfwSETNhncWdmFaKdRNE
+#EXTINF:-1 tvg-id="nowtv:4022" tvg-logo="/api/nowtv/logo/4022" group-title="Custom",Sky Sports Action
+https://film4k.pl/api/m3u/1ee23160930be4077b4b821369b762f7/stream/nowtv%3A4022?exp=1796024930606&sig=DF8h1rm4Kl-3Vna2XTlqi8
+#EXTINF:-1 tvg-id="nowtv:3940" tvg-logo="/api/nowtv/logo/3940" group-title="Custom",Sky Sports Plus
+https://film4k.pl/api/m3u/1ee23160930be4077b4b821369b762f7/stream/nowtv%3A3940?exp=1796024930606&sig=nciBT3Ota95WdGl1KYfN8G
+#EXTINF:-1 tvg-id="nowtv:4032" tvg-logo="/api/nowtv/logo/4032" group-title="Custom",Sky Sports Racing
+https://film4k.pl/api/m3u/1ee23160930be4077b4b821369b762f7/stream/nowtv%3A4032?exp=1796024930606&sig=N4afwx8nvLSQG5RmEUvMuv
+#EXTINF:-1 tvg-id="nowtv:4090" tvg-logo="/api/nowtv/logo/4090" group-title="Custom",Sky Sports Mix
+https://film4k.pl/api/m3u/1ee23160930be4077b4b821369b762f7/stream/nowtv%3A4090?exp=1796024930606&sig=ma4tvrUTyBAAdgg1Eqlkxt
+
