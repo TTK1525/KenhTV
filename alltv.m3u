@@ -501,7 +501,7 @@ https://freem3u.xyz/api/live/play.m3u8?vid=90
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #https://vietmitv.id.vn/c.php?k=ddf8023
-https://freem3u.xyz/api/live/play.m3u8?vid=25
+https://vietmitv.id.vn/c.php?k=c7ff659461c385db
 
 #EXTINF:-1 tvg-id="thvl2" group-title="🇻🇳 THDT | THVL" tvg-logo="https://i.imgur.com/wYadDFn.png",Vĩnh Long 2 HD
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/81.0.4044.138 Safari/537.36 Edge/12.246"
